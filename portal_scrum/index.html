@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal educativo sobre la metodología ágil Scrum para estudiantes de 7.º año.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Metodología Ágil Scrum - E.E.S.T. N° 4 - Berazategui</title>
+  <link rel="icon" type="image/png" href="assets/LogoTec4Blanco.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Portal Scrum, inicio">
+        <span class="brand-mark"><img src="assets/LogoTec4Blanco.png"
+         alt="Escudo E.E.S.T. N.º 4"><span>.</span></span>
+        <span class="brand-copy">PORTAL <strong>SCRUM</strong><small>E.E.S.T. N° 4 · BERAZATEGUI</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#scrum">¿Qué es Scrum?</a>
+        <a href="#roles">Roles</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#artefactos">Artefactos</a>
+        <a href="#sprint" class="nav-cta">Ver Sprint <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="pulse"></span> GUÍA DE APRENDIZAJE · CICLO 2027</div>
+        <h1>Trabajar mejor.<br><span>Entregar valor.</span></h1>
+        <p class="hero-lead">Descubrí Scrum: un marco de trabajo ágil para organizar equipos, aprender en cada etapa y construir productos de manera colaborativa.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#scrum">Comenzar recorrido <span>→</span></a>
+          <a class="button button-ghost" href="#sprint">Explorar el Sprint</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>Marco ágil</span></div>
+          <div><strong>02</strong><span>Trabajo en equipo</span></div>
+          <div><strong>03</strong><span>Mejora continua</span></div>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-card"><span class="mini-dot"></span> Sprint activo <b>●</b><small>Objetivo en progreso</small></div>
+        <div class="floating-number">24<span>h</span></div>
+        <div class="hero-cross">+</div>
+      </div>
+      <div class="hero-bottom container"><span>01 / INTRODUCCIÓN</span><span>DESLIZÁ PARA EXPLORAR ↓</span></div>
+    </section>
+
+    <section class="section intro-section" id="scrum">
+      <div class="container two-col">
+        <div>
+          <div class="section-kicker">01 — FUNDAMENTOS</div>
+          <h2>¿Qué es <span>Scrum</span>?</h2>
+          <p class="section-lead">Scrum es un marco de trabajo liviano que ayuda a personas, equipos y organizaciones a generar valor mediante soluciones adaptativas para problemas complejos.</p>
+          <p>El trabajo se organiza en ciclos cortos llamados <strong>Sprints</strong>. Al finalizar cada ciclo, el equipo obtiene un incremento del producto, recibe devoluciones y decide cómo continuar.</p>
+          <a class="text-link" href="#roles">Conocé quiénes participan <span>→</span></a>
+        </div>
+        <div class="principle-panel">
+          <div class="panel-top"><span>SCRUM FRAMEWORK</span><span class="panel-status">● ENFOQUE ÁGIL</span></div>
+          <div class="principle-quote">“Inspeccionar, adaptar y avanzar.”</div>
+          <div class="principle-line"></div>
+          <div class="principle-stats">
+            <div><strong>Transparencia</strong><small>El trabajo y su estado son visibles.</small></div>
+            <div><strong>Inspección</strong><small>Se revisa el progreso con frecuencia.</small></div>
+            <div><strong>Adaptación</strong><small>Se ajusta el camino cuando hace falta.</small></div>
+          </div>
+          <span class="panel-index">S / 01</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="roles">
+      <div class="container">
+        <div class="section-kicker">02 — RESPONSABILIDADES</div>
+        <div class="section-heading-row"><h2>Un equipo.<br><span>Un objetivo común.</span></h2><p>En Scrum existe un Scrum Team pequeño, multifuncional y autogestionado. Sus integrantes colaboran para alcanzar el objetivo del producto.</p></div>
+        <div class="role-grid">
+          <article class="role-card">
+            <div class="card-number">01 / PRODUCTO</div><div class="role-icon">◎</div>
+            <h3>Product Owner</h3>
+            <p>Es responsable de maximizar el valor del producto y de gestionar eficazmente el Product Backlog.</p>
+            <ul><li>Define y comunica el Product Goal.</li><li>Ordena los elementos del backlog.</li><li>Hace visible qué trabajo aporta más valor.</li></ul>
+          </article>
+          <article class="role-card featured">
+            <div class="card-number">02 / PROCESO</div><div class="role-icon">⌘</div>
+            <h3>Scrum Master</h3>
+            <p>Ayuda a que Scrum se comprenda y aplique correctamente, mejorando la efectividad del equipo.</p>
+            <ul><li>Facilita la comprensión de Scrum.</li><li>Ayuda a eliminar impedimentos.</li><li>Promueve la mejora continua.</li></ul>
+          </article>
+          <article class="role-card">
+            <div class="card-number">03 / DESARROLLO</div><div class="role-icon">⌁</div>
+            <h3>Developers</h3>
+            <p>Son las personas que crean el incremento utilizable en cada Sprint.</p>
+            <ul><li>Planifican el trabajo del Sprint.</li><li>Construyen con calidad.</li><li>Adaptan su plan diariamente.</li></ul>
+          </article>
+        </div>
+        <p class="note">En Scrum no hay subequipos ni jerarquías internas dentro del Scrum Team: las responsabilidades se complementan.</p>
+      </div>
+    </section>
+
+    <section class="section events-section" id="eventos">
+      <div class="container">
+        <div class="section-kicker">03 — RITMO DE TRABAJO</div>
+        <div class="section-heading-row"><h2>Los eventos<br><span>de Scrum.</span></h2><p>Los eventos generan regularidad y reducen la necesidad de reuniones no definidas. Cada uno tiene un propósito concreto.</p></div>
+        <div class="event-list">
+          <article class="event-row"><div class="event-time">HASTA 1 MES</div><div class="event-symbol">◷</div><div><h3>Sprint</h3><p>Contenedor de todos los demás eventos. Es un período fijo de un mes o menos en el que se crea un incremento valioso y útil.</p></div><span class="event-index">01</span></article>
+          <article class="event-row"><div class="event-time">INICIO DEL SPRINT</div><div class="event-symbol">↗</div><div><h3>Sprint Planning</h3><p>El equipo define por qué el Sprint es valioso, qué se puede realizar y cómo se llevará a cabo el trabajo.</p></div><span class="event-index">02</span></article>
+          <article class="event-row"><div class="event-time">CADA DÍA · 15 MIN</div><div class="event-symbol">◉</div><div><h3>Daily Scrum</h3><p>Los Developers inspeccionan el progreso hacia el Sprint Goal y adaptan el plan para el siguiente día de trabajo.</p></div><span class="event-index">03</span></article>
+          <article class="event-row"><div class="event-time">FIN DEL SPRINT</div><div class="event-symbol">▤</div><div><h3>Sprint Review</h3><p>El equipo y los interesados inspeccionan el resultado del Sprint y conversan sobre los próximos pasos.</p></div><span class="event-index">04</span></article>
+          <article class="event-row"><div class="event-time">FIN DEL SPRINT</div><div class="event-symbol">⟳</div><div><h3>Sprint Retrospective</h3><p>El equipo analiza cómo fue el Sprint en cuanto a personas, interacciones, procesos y herramientas, y planifica mejoras.</p></div><span class="event-index">05</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section artifacts-section" id="artefactos">
+      <div class="container">
+        <div class="section-kicker">04 — ELEMENTOS DE TRABAJO</div>
+        <div class="section-heading-row"><h2>Los artefactos<br><span>hacen visible el valor.</span></h2><p>Representan trabajo o valor. Cada uno incluye un compromiso que ayuda a enfocar y medir el progreso.</p></div>
+        <div class="artifact-grid">
+          <article class="artifact-card"><div class="artifact-visual backlog-visual"><span>▤</span><span>▤</span><span>▤</span></div><div class="artifact-label">ARTEFACTO 01</div><h3>Product Backlog</h3><p>Lista emergente y ordenada de lo que se necesita para mejorar el producto.</p><div class="commitment">Compromiso: <strong>Product Goal</strong></div></article>
+          <article class="artifact-card"><div class="artifact-visual sprint-visual"><i></i><i></i><i></i><i></i></div><div class="artifact-label">ARTEFACTO 02</div><h3>Sprint Backlog</h3><p>Objetivo del Sprint, elementos seleccionados del Product Backlog y plan de acción.</p><div class="commitment">Compromiso: <strong>Sprint Goal</strong></div></article>
+          <article class="artifact-card"><div class="artifact-visual increment-visual"><span>✓</span></div><div class="artifact-label">ARTEFACTO 03</div><h3>Increment</h3><p>Resultado concreto y utilizable que se suma a los incrementos anteriores.</p><div class="commitment">Compromiso: <strong>Definition of Done</strong></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sprint-section" id="sprint">
+      <div class="container">
+        <div class="section-kicker">05 — VISUALIZACIÓN INTERACTIVA</div>
+        <div class="section-heading-row"><h2>Un Sprint,<br><span>paso a paso.</span></h2><p>Pasá el cursor o tocá cada etapa del gráfico para conocer su función. El ciclo se repite para impulsar la mejora continua.</p></div>
+        <div class="sprint-board">
+          <div class="board-top"><span>SPRINT FLOW / INTERACTIVE MAP</span><span class="board-live"><i></i> EXPLORABLE</span></div>
+          <div class="sprint-flow">
+            <button class="flow-node" data-title="Product Backlog" data-description="Lista ordenada y dinámica de todo lo que podría mejorar el producto. El Product Owner es responsable de su gestión eficaz."><span class="flow-art stack"><i></i><i></i><i></i></span><b>Product Backlog</b><small>Ideas y necesidades</small></button>
+            <span class="flow-arrow">→</span>
+            <button class="flow-node" data-title="Sprint Planning" data-description="El Scrum Team acuerda el Sprint Goal, selecciona elementos del Product Backlog y define un plan inicial para realizarlos."><span class="flow-art plan"><i></i><i></i><i></i><i></i></span><b>Sprint Planning</b><small>Planificación</small></button>
+            <span class="flow-arrow">→</span>
+            <button class="flow-node active" data-title="Sprint" data-description="Período de duración fija de un mes o menos. Durante el Sprint se realizan los eventos y se trabaja para alcanzar el Sprint Goal."><span class="flow-art cycle"><i>24h</i><i>SPRINT</i></span><b>Sprint</b><small>Un ciclo de trabajo</small></button>
+            <span class="flow-arrow">→</span>
+            <button class="flow-node" data-title="Increment" data-description="Resultado terminado que cumple la Definition of Done. Debe ser utilizable y aportar valor; puede entregarse antes de que termine el Sprint."><span class="flow-art box-art"><i>✓</i></span><b>Increment</b><small>Resultado utilizable</small></button>
+          </div>
+          <div class="tooltip-panel" id="sprintTooltip" aria-live="polite"><div class="tooltip-tag">DETALLE DE LA ETAPA</div><h3 id="tooltipTitle">Sprint</h3><p id="tooltipDescription">Período de duración fija de un mes o menos. Durante el Sprint se realizan los eventos y se trabaja para alcanzar el Sprint Goal.</p></div>
+          <div class="board-bottom"><span>TIP: SELECCIONÁ UNA ETAPA</span><span>TRANSPARENCIA · INSPECCIÓN · ADAPTACIÓN</span></div>
+        </div>
+        <div class="daily-callout"><div class="daily-icon">↻</div><div><strong>Durante el Sprint: Daily Scrum</strong><p>Una reunión de 15 minutos para que los Developers inspeccionen el progreso y ajusten el plan del día.</p></div><span class="daily-time">15 MIN</span></div>
+      </div>
+    </section>
+
+    <section class="section benefits-section">
+      <div class="container">
+        <div class="section-kicker">06 — ¿POR QUÉ UTILIZARLO?</div>
+        <div class="section-heading-row"><h2>Ventajas de<br><span>trabajar con Scrum.</span></h2><p>Scrum no garantiza el éxito por sí solo: ofrece herramientas para aprender, colaborar y responder mejor a los cambios.</p></div>
+        <div class="benefit-grid">
+          <div class="benefit"><span>↗</span><h3>Adaptabilidad</h3><p>Permite ajustar prioridades ante cambios y nueva información.</p></div>
+          <div class="benefit"><span>◉</span><h3>Transparencia</h3><p>El estado del trabajo y los objetivos se mantienen visibles.</p></div>
+          <div class="benefit"><span>⌘</span><h3>Colaboración</h3><p>Fomenta la comunicación y la responsabilidad compartida.</p></div>
+          <div class="benefit"><span>▣</span><h3>Entregas frecuentes</h3><p>Permite obtener incrementos útiles en ciclos cortos.</p></div>
+          <div class="benefit"><span>⟳</span><h3>Mejora continua</h3><p>Las retrospectivas ayudan a aprender de cada Sprint.</p></div>
+          <div class="benefit"><span>◎</span><h3>Enfoque en el valor</h3><p>Ayuda a priorizar el trabajo que más aporta al producto.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-section">
+      <div class="container closing-content"><div class="section-kicker">07 — PARA RECORDAR</div><h2>Pequeños ciclos.<br><span>Grandes aprendizajes.</span></h2><p>Scrum propone inspeccionar los resultados, aprender del proceso y adaptar el siguiente paso. El equipo avanza en conjunto.</p><a class="button button-primary" href="#inicio">Volver al inicio ↑</a></div>
+      <div class="closing-orb" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><div class="brand-mark">S<span>.</span></div><div><strong>PORTAL SCRUM</strong><small>METODOLOGÍA ÁGIL · E.E.S.T. N° 4</small></div></div>
+      <div class="footer-info"><span>PROYECTO EDUCATIVO</span><p>7.º año · Ciclo lectivo 2027</p><p>Escuela de Educación Secundaria Técnica N° 4 · Berazategui</p></div>
+      <div class="footer-info"><span>INTEGRANTES</span><p>Castro Lucio</p><p>7mo 4ta</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2027 · PORTAL DE SCRUM</span><span>Hecho para aprender y trabajar en equipo.</span></div>
+  </footer>
+</body>
+</html>
